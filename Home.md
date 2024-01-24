@@ -1,0 +1,13 @@
+Welcome to the cells wiki!
+
+# Changelog
+
+## 0.1.5 (unreleased)
+
+- Utilities to manipulate arrays: `mapArray`, `mapArrayCell`, `reduce`, `sort`
+- Remove deprecated `KeyValueStore`
+- `_cellify` and `_uncellify` for tests (not exported at package level yet)
+- Switch to [biome](https://github.com/biomejs/biome) for formatting and linting
+
+## 0.1.4
+
