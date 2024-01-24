@@ -11,3 +11,5 @@ Welcome to the cells wiki!
 
 ## 0.1.4
 
+- Manage rejections in `.set()` promises
+- Reinstate overloaded type definitions for `.map()`
