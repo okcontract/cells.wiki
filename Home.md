@@ -2,6 +2,10 @@ Welcome to the cells wiki!
 
 # Changelog
 
+## 0.1.6 (unreleased)
+
+- `Sheet.search` and `Sheet.deps` for interactive debugging
+
 ## 0.1.5
 
 - Utilities to manipulate arrays: `mapArray`, `mapArrayCell`, `reduce`, `sort`, `filter`
