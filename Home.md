@@ -2,7 +2,7 @@ Welcome to the cells wiki!
 
 # Changelog
 
-## 0.1.6 (unreleased)
+## 0.1.6
 
 - `Debugger`, a new utility class for interactive debugging
 - `mapArray` accepts async functions
