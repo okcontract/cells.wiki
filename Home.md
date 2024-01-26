@@ -4,7 +4,8 @@ Welcome to the cells wiki!
 
 ## 0.1.6 (unreleased)
 
-- `Sheet.search` and `Sheet.deps` for interactive debugging
+- `Debugger`, a new utility class for interactive debugging
+- `mapArray` accepts async functions
 
 ## 0.1.5
 
