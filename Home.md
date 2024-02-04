@@ -4,7 +4,7 @@ Welcome to the cells wiki!
 
 ## 0.1.7 (unpublished)
 
-- Fix: Some computeFn were called more than once #6
+- Fix: Some computeFn were called more than once https://github.com/okcontract/cells/issues/6
 
 ## 0.1.6
 
