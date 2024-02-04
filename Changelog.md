@@ -1,5 +1,3 @@
-# Changelog
-
 ## 0.1.7 (unpublished)
 
 - Fix: Some computeFn were called more than once https://github.com/okcontract/cells/issues/6
