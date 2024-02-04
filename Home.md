@@ -2,6 +2,10 @@ Welcome to the cells wiki!
 
 # Changelog
 
+## 0.1.7 (unpublished)
+
+- Fix: Some computeFn were called more than once #1
+
 ## 0.1.6
 
 - `Debugger`, a new utility class for interactive debugging
