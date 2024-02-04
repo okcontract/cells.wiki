@@ -5,6 +5,7 @@ Welcome to the cells wiki!
 ## 0.1.7 (unpublished)
 
 - Fix: Some computeFn were called more than once https://github.com/okcontract/cells/issues/6
+- `sheet.newProxy()` is a shorthand for `new SheetProxy(sheet)`
 
 ## 0.1.6
 
