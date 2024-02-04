@@ -5,7 +5,8 @@ When debugging complex applications, you can create a Debugger from your app tha
 ```ts
 import { Debugger } from "@scv/cells";
 
-const debug = new Debugger(core.Sheet);
+// point to your app main Sheet
+const debug = new Debugger(sheet);
 window["debug"] = debug;
 
 // you can also add a shortcut to print
