@@ -6,7 +6,7 @@
 
 ## 0.1.6
 
-- `Debugger`, a new utility class for interactive debugging
+- [`Debugger`](https://github.com/okcontract/cells/wiki/Debugger), a new utility class for interactive debugging
 - `mapArray` accepts async functions
 
 ## 0.1.5
