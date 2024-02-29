@@ -1,4 +1,4 @@
-## 0.2.0 (unreleased)
+## 0.2.0
 
 - Feature: Garbage collection
 - Feature: GC utilities (`collector`, `reuseOrCreate`)
