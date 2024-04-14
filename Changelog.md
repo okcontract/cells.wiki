@@ -1,3 +1,12 @@
+## 0.2.4 (unreleased)
+
+- Feature: new `object` utilities: `mapObject`, `reduceObject`, `asyncReduce`
+- Feature: `follow` follows a path in a `Cellified` tree
+- Feature: `isObject` utility
+- `mapArray` passes each array cell as third argument to the map function
+- `reduce` passes the total length as third argument to the reducer function
+- `jsonStringify` has a new `failOnCell` option
+
 ## 0.2.3
 
 - Feature: `nextSubscriber` subscribes to get the next value of a cell
