@@ -1,3 +1,16 @@
+## 0.2.3
+
+- Feature: `nextSubscriber` subscribes to get the next value of a cell
+- Feature: cell update directly from a pointer
+
+## 0.2.2
+
+- Feature: `jsonStringify` export any value containing cells to JSON
+
+## 0.2.1
+
+- Feature: `sort` for arrays
+
 ## 0.2.0
 
 - Feature: Garbage collection
