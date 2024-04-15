@@ -1,6 +1,7 @@
 ## 0.3.0 (Unreleased)
 
 - Feature (breaking change): `collect` removes whole subgraph by default
+- Feature: `clock` creates a special `ValueCell` that updates its tick every `delay`
 - Cleanup: rewrite all debug messages using `Sheet.debug`
 
 ## 0.2.4 - Apr 15, 2024
