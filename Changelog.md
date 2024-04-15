@@ -1,4 +1,8 @@
-## 0.2.4 (unreleased)
+## 0.3.0 (Unreleased)
+
+- Cleanup: rewrite all debug messages using `Sheet.debug`
+
+## 0.2.4 - Apr 15, 2024
 
 - Feature: new `object` utilities: `mapObject`, `reduceObject`, `asyncReduce`
 - Feature: `follow` follows a path in a `Cellified` tree
