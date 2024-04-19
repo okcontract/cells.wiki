@@ -1,7 +1,9 @@
 ## 0.3.0 (Unreleased)
 
 - Feature (breaking change): `collect` removes whole subgraph by default
+- Feature (breaking change): `proxy.get` resolves pointers
 - Feature: `clock` creates a special `ValueCell` that updates its tick every `delay`
+- Feature: `copy` creates a `ValueCell` initially synced once from any cell
 - Cleanup: rewrite all debug messages using `Sheet.debug`
 
 ## 0.2.4 - Apr 15, 2024
