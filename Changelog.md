@@ -6,7 +6,7 @@
 - Feature: `clock` creates a special `ValueCell` that updates its tick every `delay`
 - Feature: `copy` creates a `ValueCell` initially synced once from any cell
 - Feature: `cellify` has failOnCell option
-- Feature: `Debugger.debug` accepts functions for both info and data
+- Feature: `Sheet.debug` accepts functions for both info and data
 - Fix: `jsonStringify` `failOnCell` with recursive cells
 - Cleanup: rewrite all debug messages using `Sheet.debug`
 
