@@ -1,4 +1,4 @@
-## 0.3.0 (Unreleased)
+## 0.3.0 - Apr 26, 2024
 
 - Feature (breaking change): `collect` removes whole subgraph by default
 - Feature (breaking change): `proxy.get` resolves pointers
