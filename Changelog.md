@@ -2,8 +2,12 @@
 
 - Feature (breaking change): `collect` removes whole subgraph by default
 - Feature (breaking change): `proxy.get` resolves pointers
+- Feature (breaking change): `cellify` and `uncellify` are now exported
 - Feature: `clock` creates a special `ValueCell` that updates its tick every `delay`
 - Feature: `copy` creates a `ValueCell` initially synced once from any cell
+- Feature: `cellify` has failOnCell option
+- Feature: `Debugger.debug` accepts functions for both info and data
+- Fix: `jsonStringify` `failOnCell` with recursive cells
 - Cleanup: rewrite all debug messages using `Sheet.debug`
 
 ## 0.2.4 - Apr 15, 2024
