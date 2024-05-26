@@ -1,3 +1,13 @@
+## 0.3.1 - Unreleased
+
+- (breaking change): `jsonStringify` now exports Rationals as numbers until 1e9
+- (breaking change): `SheetProxy.destroy` uses garbage collection
+- Feature: `initialValue`
+- Feature: `debouncer`
+- Feature: `uncellify` has `UncellifyOptions`: `getter` sets a custom getter, `errorsAsValues` does not throw cell errors
+- Feature: `flattenObject`
+- Minor internal fixes
+
 ## 0.3.0 - Apr 26, 2024
 
 - Feature (breaking change): `collect` removes whole subgraph by default
