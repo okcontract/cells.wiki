@@ -2,6 +2,7 @@
 
 - (breaking change): `jsonStringify` now exports Rationals as numbers until 1e9
 - (breaking change): `SheetProxy.destroy` uses garbage collection
+- Feature: `sheet.collection()` forces garbage collection
 - Feature: `initialValue`
 - Feature: `debouncer`
 - Feature: `uncellify` has `UncellifyOptions`: `getter` sets a custom getter, `errorsAsValues` does not throw cell errors
