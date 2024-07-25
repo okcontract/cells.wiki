@@ -1,4 +1,9 @@
-## 0.3.1 - Unreleased
+## 0.3.2
+
+- Feature: debug `p` command can now print a range
+- Cleanup: array sort types
+
+## 0.3.1
 
 - (breaking change): `jsonStringify` now exports Rationals as numbers until 1e9
 - (breaking change): `SheetProxy.destroy` uses garbage collection
