@@ -1,7 +1,7 @@
 ## 0.3.3 - Sep 9, 2024
 
-- Feature: `debug.ee` command lists only originating errors in Sheet
-- Feature: `logger` is a automated-logger for any cell
+- Feature: `debug.ee` command lists only originating errors in _Sheet_
+- Feature: `logger` is an automated-logger for any _Cell_
 - (breaking change): `mapFlat` has been renamed to `flattenCellArray`
 - `flattenCellArray` supports null `CellArray`
 - (breaking change): `initialValue`: returns on null value
