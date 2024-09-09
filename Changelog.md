@@ -1,9 +1,18 @@
-## 0.3.2
+## 0.3.3 - Sep 9, 2024
+
+- Feature: `debug.ee` command lists only originating errors in Sheet
+- Feature: `logger` is a automated-logger for any cell
+- (breaking change): `mapFlat` has been renamed to `flattenCellArray`
+- `flattenCellArray` supports null `CellArray`
+- (breaking change): `initialValue`: returns on null value
+- Cleanup: minor fixes
+
+## 0.3.2 - Jul 25, 2024
 
 - Feature: debug `p` command can now print a range
 - Cleanup: array sort types
 
-## 0.3.1
+## 0.3.1 - May 27, 2024
 
 - (breaking change): `jsonStringify` now exports Rationals as numbers until 1e9
 - (breaking change): `SheetProxy.destroy` uses garbage collection
